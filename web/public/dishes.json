@@ -1,0 +1,49 @@
+[
+  { "id": "red-caviar", "name": "Красная икра", "category": "Закуски" },
+  { "id": "salo-sandwich", "name": "Бутерброды с салом и хреном", "category": "Закуски" },
+  { "id": "sprats-sandwich", "name": "Бутерброды со шпротами", "category": "Закуски" },
+  {
+    "id": "pickles",
+    "name": "Соленья",
+    "category": "Закуски",
+    "desc": "Огурчики, помидорчики, перчики, оливки"
+  },
+  { "id": "cheese-plate", "name": "Сырная тарелка", "category": "Закуски" },
+  { "id": "sausage-plate", "name": "Колбасная тарелка", "category": "Закуски" },
+  { "id": "lisichka", "name": "Салат «Лисичка»", "category": "Салати" },
+  { "id": "mimosa", "name": "Мимоза", "category": "Салати" },
+  { "id": "shuba", "name": "Шуба", "category": "Салати" },
+  { "id": "olivier", "name": "Оливье", "category": "Салати" },
+  { "id": "potato-mash", "name": "Картофельное пюре", "category": "Гаряче", "group": "potato" },
+  {
+    "id": "potato-baked",
+    "name": "Запечённый картофель с розмарином",
+    "category": "Гаряче",
+    "group": "potato"
+  },
+  {
+    "id": "potato-country",
+    "name": "Картофель по-деревенски",
+    "category": "Гаряче",
+    "group": "potato"
+  },
+  {
+    "id": "potato-dill",
+    "name": "Отварной картофель с укропом",
+    "category": "Гаряче",
+    "group": "potato"
+  },
+  { "id": "meat-buzhenina", "name": "Буженина", "category": "Гаряче", "group": "meat" },
+  {
+    "id": "meat-chicken",
+    "name": "Курица целиком в духовке",
+    "category": "Гаряче",
+    "group": "meat"
+  },
+  { "id": "meat-duck", "name": "Утка с яблоками", "category": "Гаряче", "group": "meat" },
+  { "id": "meat-french", "name": "Мясо по-французски", "category": "Гаряче", "group": "meat" },
+  { "id": "kutia", "name": "Кутья", "category": "Святвечір" },
+  { "id": "mandarins", "name": "Мандарины", "category": "Фрукти" },
+  { "id": "pineapple", "name": "Ананасы", "category": "Фрукти" },
+  { "id": "grapes", "name": "Виноград", "category": "Фрукти" }
+]
