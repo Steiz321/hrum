@@ -1,0 +1,25 @@
+name = "hrum"
+main = "worker/index.ts"
+compatibility_date = "2026-12-01"
+
+[assets]
+directory = "web/dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+run_worker_first = ["/api/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "hrum"
+# Заміни на id з `npx wrangler d1 create hrum` перед першим деплоєм.
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "migrations"
+
+[vars]
+# Telegram id адмінів через кому, напр. "123456789"
+ADMIN_IDS = ""
+# Username бота без @, напр. "hrum_family_bot"
+BOT_USERNAME = ""
+
+# BOT_TOKEN: `npx wrangler secret put BOT_TOKEN` (прод) або .dev.vars (локально).
+# DEV_MODE: лише в .dev.vars. Ніколи тут.

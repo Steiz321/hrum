@@ -1,0 +1,31 @@
+:root {
+  --bg: #16131c;
+  --surface: #211c2b;
+  --surface-2: #2a2435;
+  --accent: #ff4d5e;
+  --star: #ffc94d;
+  --text: #ffffff;
+  --muted: #bdb6cc;
+  --border: #3a3446;
+  --font-display: "Unbounded", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  overscroll-behavior: none;
+}
+
+#app {
+  min-height: 100%;
+}
