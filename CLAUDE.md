@@ -5,7 +5,9 @@
 - `shared/types.ts` — контракт API. Змінювати його лише у фазі 1 або окремим узгодженим PR.
 - TypeScript strict, без `any` без коментаря чому.
 - Без нових залежностей, якщо можна обійтись платформою (WebCrypto, fetch, DOM).
-- Секрети (`BOT_TOKEN`) — лише через `wrangler secret`, ніколи в коді чи `wrangler.toml`.
-- Перед PR: `npm run lint && npm test && npm run build` мають бути зелені.
+- Секрети (`BOT_TOKEN`) — у проді лише через `wrangler secret`, локально — у `.dev.vars` (в `.gitignore`). Ніколи в коді чи `wrangler.toml`. `DEV_MODE` — лише в `.dev.vars`.
+- Ніколи не логувати `Authorization` / `initData`.
+- Дані користувачів рендерити лише через `textContent`/`setAttribute`, `innerHTML` з даними заборонено.
+- Перед PR: `npm run lint && npm run typecheck && npm test && npm run build` мають бути зелені, і пройдено рев'ю агентом `reviewer`.
 - Опис PR: що зроблено, як перевірити локально, відхилення від SPEC (якщо є).
 - Коміти — Conventional Commits (`feat:`, `fix:`, `docs:`, `chore:`, `test:`).
